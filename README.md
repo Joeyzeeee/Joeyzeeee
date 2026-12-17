@@ -18,10 +18,10 @@
 
 ## About
 
-- 🎓 Studying Information Systems Business at State Polytechnic of Malang.
-- 🤝 Experienced in coordinating tasks and collaborating on software projects.
-- 🧩 Interested in project management, team coordination, and software development.
-- 🌱 Continuously learning how to build better products and work better with teams.
+- Studying Information Systems Business at State Polytechnic of Malang.
+- Experienced in coordinating tasks and collaborating on software projects.
+- Interested in project management, team coordination, and software development.
+- Continuously learning how to build better products and work better with teams.
 
 ## Tech Stack
 
